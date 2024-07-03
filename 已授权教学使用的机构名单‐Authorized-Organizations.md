@@ -5,3 +5,4 @@
 * 香港丽泽中学 Lai Chack Middle School
 * 武汉城市学院 Wuhan University of Science and Technology Urban College
 * 深圳第二实验学校 Shenzhen Second Experimental School
+* 江苏省连云港中医药高等职业技术学校 Jiangsu Lianyungang Vocational and Technical School of Traditional Chinese Medicine
